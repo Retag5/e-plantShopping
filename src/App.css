@@ -1,0 +1,68 @@
+.landing-page {
+  background-image: url('./assets/background.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.landing-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px;
+}
+
+.welcome-box {
+  text-align: center;
+  max-width: 420px;
+}
+
+.welcome-box h1 {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+}
+
+.divider {
+  width: 120px;
+  height: 4px;
+  background: white;
+  margin: 12px auto;
+  border-radius: 2px;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  margin-bottom: 24px;
+}
+
+.landing-start-button {
+  background: #fff;
+  color: #1b5e20;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.landing-start-button:hover {
+  background: #c8e6c9;
+  transform: scale(1.05);
+}
+
+.product-list-container {
+  display: none;
+}
+
+.product-list-container.visible {
+  display: block;
+}
